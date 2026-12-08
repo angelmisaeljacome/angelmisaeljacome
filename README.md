@@ -26,8 +26,10 @@ Estudiante de Licenciatura en Ingeniería en Sistemas y Tecnologías de la Infor
 
 ## 🎓 Formación académica
 
+- **Educación superior** — Telebachillerato Tenochtitlán · 2020 – 2023
 - **Licenciatura en Ingeniería en Sistemas y Tecnologías de la Información** — Universidad Veracruzana · 2024 – En curso(5to semestre)
-- [Cursos, diplomados o certificaciones relevantes]
+- **English Proficiency – Intermediate** — Bécalos English Challenge, powered by Voxy · 2026
+- **Fortinet NSE 1 Certified in Cybersecurity** — Fortinet · 2026 – 2028
 
 ## 🛠️ Habilidades de desarrollo
 
