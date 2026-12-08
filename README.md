@@ -26,7 +26,7 @@ Estudiante de Licenciatura en Ingeniería en Sistemas y Tecnologías de la Infor
 
 ## 🎓 Formación académica
 
-- **Educación superior** — Telebachillerato Tenochtitlán · 2020 – 2023
+- **Educación media superior** — Telebachillerato Tenochtitlán · 2020 – 2023
 - **Licenciatura en Ingeniería en Sistemas y Tecnologías de la Información** — Universidad Veracruzana · 2024 – En curso(5to semestre)
 - **English Proficiency – Intermediate** — Bécalos English Challenge, powered by Voxy · 2026
 - **Fortinet NSE 1 Certified in Cybersecurity** — Fortinet(2026–2028)
@@ -56,7 +56,7 @@ Estudiante de Licenciatura en Ingeniería en Sistemas y Tecnologías de la Infor
 
 ## 📐 Metodología
 Scrum — Product Backlog, sprints, planning poker y burndown (proyecto ScrumBird).
-Ingeniería de requisitos — trabajé con la metodología del libro Software Requirements, 3rd Edition (Karl Wiegers y Joy Beatty) en la materia de Procesos de Desarrollo de Software en el repositorio... . En el modelado de casos de uso desde sus correspondientes diagramas hasta su implementacion y pruebas.
+Ingeniería de requisitos — trabajé con la metodología del libro Software Requirements, 3rd Edition (Karl Wiegers y Joy Beatty) en la materia de Procesos de Desarrollo de Software en el repositorio [Restaurante](https://github.com/DAL225/Restaurante-Equipo-A.git). En el modelado de casos de uso desde sus correspondientes diagramas hasta su implementacion y pruebas.
 
 ## 🚀 Proyectos más importantes
 
@@ -84,12 +84,12 @@ Ingeniería de requisitos — trabajé con la metodología del libro Software Re
 ## 🌎 Idiomas
 
 - Español — nativo
-- Inglés — nivel: A2
+- Inglés — nivel intermedio (B1 en escritura y A2 en expresión oral).
 
 ## 📬 Contacto
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angelmisaeljacome@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/angel-misael-jacome-sanchez-639226321)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angel-misael-jacome-sanchez-639226321)
 [![Hotmail](https://img.shields.io/badge/Hotmail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:amissael_12@hotmail.com)
 
 ---
